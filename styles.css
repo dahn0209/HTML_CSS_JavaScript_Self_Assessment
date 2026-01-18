@@ -1,0 +1,249 @@
+/* Global */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: sans-serif;
+}
+
+/* This is the Layout to keep footer at bottom */
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: #f7f7fa;
+  color: #222;
+}
+
+/* .page-content */
+
+main {
+  flex: 1; /* The main grows, while footer stays at bottom */
+}
+
+/* Header + navbar */
+header {
+  background-color: #1f2933;
+  color: #f9fafb;
+}
+
+nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: 700;
+  text-decoration: none;
+  color: #facc15;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+/* Sections */
+.section {
+  max-width: 1100px;
+  margin: 1.75rem auto;
+  padding: 1.5rem 1.25rem;
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
+}
+
+.section h1,
+.section h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+/* Inline code look */
+code {
+  background-color: #e5e7eb;
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.35rem;
+  font-size: 0.9em;
+}
+
+/* Lists */
+.tag-list,
+.seo-list {
+  padding-left: 1.25rem;
+}
+
+/* 3×3 plain grid */
+.plain-grid {
+  display: inline-block; /* shrink-wrap around rows */
+}
+
+
+.grid-cell {
+  display: inline-flex; /* This is inline so rows  work. The flex is for centering */
+  width: 60px;
+  height: 60px; 
+  align-items: center; 
+  justify-content: center; 
+  margin: 0.15rem;
+  border: 1px solid #9ca3af;
+  border-radius: 0.35rem;
+  background-color: #f3f4f6;
+  font-weight: 600;
+}
+
+/* Box model gallery */
+.box-gallery {
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+  flex-wrap: wrap; /* prevents overflow on small screens */
+}
+
+.box-group {
+  flex: 1;
+  min-width: 260px; /* keeps columns readable */
+}
+
+
+.box-row {
+  list-style: none;
+    padding: 0;
+    margin: 0 0 1rem 0;
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.box {
+  width: 110px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0.85rem;
+  background-color: #e5e7eb;
+}
+
+/* Border variations */
+.border-0 {
+  border: 0;
+}
+.border-5 {
+  border: 5px solid #111827;
+}
+.border-10 {
+  border: 10px solid #111827;
+}
+
+/* Margin variations */
+.margin-0 {
+  margin: 0;
+  border: 2px solid #0369a1;
+}
+.margin-5 {
+  margin: 5px;
+  border: 2px solid #0369a1;
+}
+.margin-10 {
+  margin: 10px;
+  border: 2px solid #0369a1;
+}
+
+/* Padding variations */
+.padding-0 {
+  padding: 0;
+  border: 2px solid #16a34a;
+}
+.padding-5 {
+  padding: 5px;
+  border: 2px solid #16a34a;
+}
+.padding-10 {
+  padding: 10px;
+  border: 2px solid #16a34a;
+}
+
+/* Positioning examples */
+.position-container {
+  position: relative;
+  min-height: 220px;
+  border: 1px dashed #9ca3af;
+  padding: 1rem;
+  margin-top: 1rem;
+  background-color: #f9fafb;
+}
+
+article {
+  width: 190px;
+  padding: 0.75rem;
+  border-radius: 0.6rem;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+  background-color: #e0f2fe;
+  border: 1px solid #0284c7;
+}
+
+/* static = THis is the default */
+.pos-static {
+  position: static;
+}
+
+/* relative: This nudged from normal spot */
+.pos-relative {
+  position: relative;
+  top: 12px;
+  left: 16px;
+  background-color: #dcfce7;
+  border-color: #22c55e;
+}
+
+/* absolute: This pinned inside container */
+.pos-absolute {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: #fee2e2;
+  border-color: #f97316;
+}
+
+/* fixed: This sticks to viewport */
+.pos-fixed {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  background-color: #fef3c7;
+  border-color: #eab308;
+  z-index: 10;
+}
+
+/* Footer */
+footer {
+  background-color: #111827;
+  color: #e5e7eb;
+  text-align: center;
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>HTML + CSS + JavaScript Self Assessment</title>
+
+    <!-- Basic SEO -->
+    <meta
+      name="description"
+      content="Practice page for HTML,CSS, and JavaScript: layout, box model, font sizes, and positioning."
+    />
+    <meta name="author" content="David Ahn" />
+    <link rel="canonical" href="" />
+    <!-- External stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+     <!-- External script -->
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <a class="logo" href="#intro">
+          HTML + CSS + JavaScript Self Assessment</a
+        >
+        <ul class="nav-list">
+          <li><a href="#tags">HTML Tags</a></li>
+          <li><a href="#seo">SEO</a></li>
+          <li><a href="#grid">3×3 Grid</a></li>
+          <li><a href="#box-model">Box Model</a></li>
+          <li><a href="#fonts">Font Sizes</a></li>
+          <li><a href="#positioning">Positioning</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="page-content">
+      <!-- MAIN HEADER -->
+      <section id="intro" class="section">
+        <h1 id="intro-heading">
+          HTML &amp; CSS &amp; JavaScript Self-Assessment
+        </h1>
+      </section>
+
+      <!-- SECTION 1: 10 USEFUL HTML TAGS -->
+      <section id="tags" class="section">
+        <h2 id="tags-heading">Ten Useful HTML Tags</h2>
+        <ol class="tag-list">
+          <li>
+            <code>&lt;header&gt;</code> – wraps the top of a page, often
+            containing a logo and navigation.
+          </li>
+          <li><code>&lt;nav&gt;</code> – groups navigation links for menus.</li>
+          <li>
+            <code>&lt;main&gt;</code> – marks the primary content of the
+            document.
+          </li>
+          <li>
+            <code>&lt;section&gt;</code> – groups related content into thematic
+            sections.
+          </li>
+          <li>
+            <code>&lt;article&gt;</code> – self-contained content such as a blog
+            post.
+          </li>
+          <li>
+            <code>&lt;h1&gt;…&lt;h6&gt;</code> – headings that define the page
+            outline.
+          </li>
+          <li><code>&lt;p&gt;</code> – paragraphs of text.</li>
+          <li>
+            <code>&lt;ul&gt;</code> / <code>&lt;ol&gt;</code> /
+            <code>&lt;li&gt;</code> – unordered/ordered lists and list items.
+          </li>
+          <li><code>&lt;a&gt;</code> – links to other pages or sections.</li>
+          <li>
+            <code>&lt;footer&gt;</code> – wraps the bottom area with site info
+            and copyright.
+          </li>
+        </ol>
+      </section>
+
+      <!-- SECTION 2: SEO HEADER TAGS -->
+      <section id="seo" class="section">
+        <h2 id="seo-heading">Important Header Tags for SEO</h2>
+
+        <ul class="seo-list">
+          <li>
+            <strong>&lt;title&gt;</strong> – the text that appears as the page
+            title in search results and browser tabs.
+          </li>
+          <li>
+            <strong>&lt;meta name="description"&gt;</strong> – short summary of
+            the page, often shown under the title in results.
+          </li>
+          <li>
+            <strong>&lt;meta name="viewport"&gt;</strong> – makes the page
+            responsive on mobile devices.
+          </li>
+          <li>
+            <strong>&lt;meta charset="UTF-8"&gt;</strong> – specifies the
+            character encoding.
+          </li>
+          <li>
+            <strong>&lt;link rel="canonical"&gt;</strong> – points to the
+            preferred URL and helps avoid duplicate-content issues.
+          </li>
+          <li>
+            <strong>Semantic headings (&lt;h1&gt; to &lt;h6&gt;)</strong> –
+            create a clear content hierarchy that search engines can follow.
+          </li>
+        </ul>
+      </section>
+
+      <!-- SECTION 3: 3×3 GRID WITH  DIVS + SPANS (NO TABLE/GRID CSS) -->
+      <section id="grid" class="section">
+        <h2 id="grid-heading">3×3 Layout Using Only Divs and Spans</h2>
+        <p>
+          This simple 3×3 layout uses only <code>&lt;div&gt;</code> and
+          <code>&lt;span&gt;</code>, without tables or CSS grid.
+        </p>
+
+        <div class="plain-grid">
+          <div class="grid-row">
+            <span class="grid-cell">[1]</span>
+            <span class="grid-cell">[2]</span>
+            <span class="grid-cell">[3]</span>
+          </div>
+          <div class="grid-row">
+            <span class="grid-cell">[4]</span>
+            <span class="grid-cell">[5]</span>
+            <span class="grid-cell">[6]</span>
+          </div>
+          <div class="grid-row">
+            <span class="grid-cell">[7]</span>
+            <span class="grid-cell">[8]</span>
+            <span class="grid-cell">[9]</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: BOX MODEL GALLERY
+      <section id="box-model" class="section">
+        <h2 id="box-heading">CSS Box Model Gallery</h2>
+
+        <article class="box-group">
+          <h3>Border (0px, 5px, 10px)</h3>
+          <ul class="box-row">
+            <li class="box border-0">border: 0px</li>
+            <li class="box border-5">border: 5px</li>
+            <li class="box border-10">border: 10px</li>
+          </ul>
+        </article>
+
+        <article class="box-group">
+          <h3>Margin (0px, 5px, 10px)</h3>
+          <ul class="box-row">
+            <li class="box margin-0">margin: 0px</li>
+            <li class="box margin-5">margin: 5px</li>
+            <li class="box margin-10">margin: 10px</li>
+          </ul>
+        </article>
+
+        <article class="box-group">
+          <h3>Padding (0px, 5px, 10px)</h3>
+          <ul class="box-row">
+            <li class="box padding-0">padding: 0px</li>
+            <li class="box padding-5">padding: 5px</li>
+            <li class="box padding-10">padding: 10px</li>
+          </ul>
+        </article>
+      </section> -->
+
+      <section id="box-model" class="section">
+        <h2 id="box-heading">CSS Box Model Gallery</h2>
+
+        <section class="box-gallery">
+          <article class="box-group">
+            <h3>Border (0px, 5px, 10px)</h3>
+            <ul class="box-row">
+              <li class="box border-0">border: 0px</li>
+              <li class="box border-5">border: 5px</li>
+              <li class="box border-10">border: 10px</li>
+            </ul>
+          </article>
+
+          <article class="box-group">
+            <h3>Margin (0px, 5px, 10px)</h3>
+            <ul class="box-row">
+              <li class="box margin-0">margin: 0px</li>
+              <li class="box margin-5">margin: 5px</li>
+              <li class="box margin-10">margin: 10px</li>
+            </ul>
+          </article>
+
+          <article class="box-group">
+            <h3>Padding (0px, 5px, 10px)</h3>
+            <ul class="box-row">
+              <li class="box padding-0">padding: 0px</li>
+              <li class="box padding-5">padding: 5px</li>
+              <li class="box padding-10">padding: 10px</li>
+            </ul>
+          </article>
+        </section>
+      </section>
+
+      <!-- SECTION 5: FONT SIZES WITH ABSOLUTE & RELATIVE UNITS -->
+      <section id="fonts" class="section">
+        <h2 id="fonts-heading">Font Sizes: Absolute and Relative Units</h2>
+
+        <ul>
+          <li style="font-size: 12px">
+            This text is the same in every item.
+            <strong>12px</strong> is an absolute unit. You would use pixels for
+            small UI elements like captions, labels, or icons where precise
+            sizing is important and should not scale.
+          </li>
+
+          <li style="font-size: 16px">
+            This text is the same in every item.
+            <strong>16px</strong> is an absolute unit and is commonly used as
+            default body text size for readability on desktop screens.
+          </li>
+
+          <li style="font-size: 1em">
+            This text is the same in every item.
+            <strong>1em</strong> is a relative unit based on the parent element.
+            It is useful when text should scale relative to its container, such
+            as text inside cards or components.
+          </li>
+
+          <li style="font-size: 1.5rem">
+            This text is the same in every item.
+            <strong>1.5rem</strong> is relative to the root element. It is ideal
+            for headings that should stay consistent across the entire site
+            regardless of nesting.
+          </li>
+
+          <li style="font-size: 2rem">
+            This text is the same in every item.
+            <strong>2rem</strong> is also relative to the root element and works
+            well for section titles or emphasis text that needs to stand out.
+          </li>
+
+          <li style="font-size: 3vw">
+            This text is the same in every item.
+            <strong>3vw</strong> is relative to the viewport width. It is useful
+            for responsive text such as hero headings that scale with screen
+            size.
+          </li>
+        </ul>
+      </section>
+
+      <!-- SECTION 6: POSITIONING EXAMPLES -->
+      <section id="positioning" class="section">
+        <h2 id="positioning-heading">CSS Positioning Examples</h2>
+
+        <section class="position-container">
+          <article class="pos-static">
+            <h3>Static</h3>
+            <p>Default flow in the document. Used for regular content.</p>
+          </article>
+
+          <article class="pos-relative">
+            <h3>Relative</h3>
+            <p>
+              Offset from its normal position. Good for small decorative shifts.
+            </p>
+          </article>
+
+          <article class="pos-absolute">
+            <h3>Absolute</h3>
+            <p>
+              Positioned relative to the nearest positioned ancestor. Useful for
+              badges or icons in a corner.
+            </p>
+          </article>
+
+          <article class="pos-fixed">
+            <h3>Fixed</h3>
+            <p>
+              Stays in the same place when the page scrolls (e.g., a chat or
+              “Back to Top” button).
+            </p>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>HTML + CSS Practice + JavaScript Assignment</p>
+    </footer>
+  </body>
+</html>
